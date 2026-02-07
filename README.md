@@ -1,66 +1,16 @@
-# VKX Technologies / VKX Group
+# VKX Wallet Security Architecture
 
-Institucional Premium & CRM Admin
+DOI: https://zenodo.org/records/18512818
 
-Site institucional ultra moderno com imersão Three.js, CRM básico, links de pagamento e gerador de orçamentos em PDF.
+This repository contains the technical architecture and defensive publication documents for the VKX Wallet security model.
 
-## Tecnologias
+## Documents
 
-- **Backend:** Node.js 20+, Express.js, TypeScript
-- **Frontend:** EJS (SSR), TailwindCSS 4, Three.js
-- **Banco de Dados:** Prisma + SQLite (Dev) / PostgreSQL (Prod)
-- **Segurança:** Helmet, CSRF, Rate Limit, Bcrypt
-- **Funcionalidades:** PDF (Puppeteer), E-mail Marketing (Nodemailer + Cron), Pagamentos (MercadoPago/BTG)
+- [README_DEFENSIVE_PUBLICATION.md](./README_DEFENSIVE_PUBLICATION.md)
+- [VKX_Security_Architecture_v1.0.pdf](./VKX_Security_Architecture_v1.0.pdf)
 
-## Instalação
+## Overview
 
-1.  Instale as dependências:
+The VKX Wallet implements an incremental security architecture focusing on Post-Quantum Readiness and a Hybrid Signing Model (ECDSA + ML-DSA).
 
-    ```bash
-    npm install
-    ```
-
-2.  Configure o arquivo `.env` (use o `.env.example` como base).
-
-3.  Prepare o banco de dados:
-
-    ```bash
-    npm run migrate
-    npm run seed
-    ```
-
-4.  Compile o CSS e TypeScript:
-    ```bash
-    npm run build
-    ```
-
-## Execução
-
-- **Desenvolvimento:**
-  ```bash
-  npm run dev
-  ```
-- **Produção:**
-  ```bash
-  npm run build
-  npm start
-  ```
-
-## Acesso Admin
-
-- **URL:** `/admin/login`
-- **Email:** `admin@vkx.com.br` (configurável no .env)
-- **Senha:** `admin3232` (configurável no .env)
-
-## Estrutura do Projeto
-
-- `src/server.ts`: Ponto de entrada e configuração do servidor.
-- `src/routes/`: Definição de rotas públicas, admin e API.
-- `src/services/`: Lógica de negócio (E-mail, PDF, Pagamentos).
-- `views/`: Templates EJS e layouts.
-- `public/`: Assets estáticos, CSS compilado e JS frontend (Three.js).
-- `prisma/`: Schema do banco de dados e migrations.
-
----
-
-Desenvolvido por VKX Technologies.
+For more information, visit the [official security page](https://www.vkxtech.com.br/security-architecture).
